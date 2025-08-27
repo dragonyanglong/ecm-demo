@@ -1,6 +1,10 @@
 import numpy as np
 
 
+def add(a, b):
+    return a + b
+
+
 def dot_product(a, b):
     """Compute the dot product of two vectors of any size.
 
