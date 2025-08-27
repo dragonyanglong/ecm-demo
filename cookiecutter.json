@@ -1,0 +1,18 @@
+{
+  "maintainer_name": "Long Yang",
+  "maintainer_email": "dragonyang92@gmail.com",
+  "maintainer_github_username": "dragonyanglong",
+  "contributors": "Long Yang, Simon Billinge",
+  "license_holders": "ECM35",
+  "project_name": "ecm-demo",
+  "github_username_or_orgname": "dragonyanglong",
+  "github_repo_name": "ecm-demo",
+  "conda_pypi_package_dist_name": "ecm-demo",
+  "package_dir_name": "ecm_demo",
+  "project_short_description": "This is the software fayre demo for scikit package.",
+  "project_keywords": "python, package",
+  "minimum_supported_python_version": "3.11",
+  "maximum_supported_python_version": "3.13",
+  "project_needs_c_code_compiled": "No",
+  "project_has_gui_tests": "No"
+}
